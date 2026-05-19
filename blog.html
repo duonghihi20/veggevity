@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiến thức | Veggevity</title>
+    <meta name="description" content="Veggevity chia sẻ các bài viết ngắn về dinh dưỡng chay, món ăn dễ bắt đầu và gợi ý cho người lớn tuổi." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+
+      <nav class="site-nav">
+        <div class="nav-inner">
+          <a class="brand-mark" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="Logo Veggevity" />
+            <div class="brand-text">
+              <strong>Veggevity</strong>
+              <span>Ăn chay với sự rõ ràng, an tâm và chăm chút</span>
+            </div>
+          </a>
+          <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+            <a href="shop.html">Cửa hàng</a>
+            <a class="active" href="nutrition.html">Dinh dưỡng</a>
+            <a href="consultation.html">Tư vấn</a>
+            <a href="about.html">Về Veggevity</a>
+          </div>
+          <div class="nav-actions">
+            <button id="openCartBtn" class="nav-icon-btn">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+              <span id="cartBadge" class="cart-count">0</span>
+            </button>
+            <div class="user-dropdown">
+              <button class="nav-icon-btn user-btn">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+              </button>
+              <div class="dropdown-menu">
+                <a href="myorder.html">Đơn hàng của tôi</a>
+                <a href="profile.html">Thông tin cá nhân</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="container">
+          <div class="chip-row" style="margin-bottom: 1rem">
+            <span class="pill">Vegetarian Nutrition Basics</span>
+            <span class="pill">Recipes and Meal Ideas</span>
+            <span class="pill">Beginner Guide</span>
+            <span class="pill">Elderly Nutrition</span>
+            <span class="pill">Bone Health</span>
+            <span class="pill">B12 and Micronutrients</span>
+          </div>
+          <div class="article-grid" data-blog-grid="blog"></div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="cta-band reveal">
+            <div>
+              <strong class="display">Đọc xong rồi, bước tiếp theo là gì?</strong>
+              <p>Veggevity luôn giữ lối đi gần: quay lại cửa hàng để chọn món, hoặc gửi một câu hỏi nếu bạn muốn được định hướng cụ thể hơn.</p>
+            </div>
+            <div class="contact-actions">
+              <a class="button button-primary" href="shop.html">Chọn món phù hợp</a>
+              <a class="button button-secondary" href="consultation.html">Gửi câu hỏi</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <div>
+            <strong>Editorial Direction</strong>
+            <p>Ngắn gọn, ấm áp và thực tế để người đọc thấy đây là một cẩm nang đáng quay lại thay vì một kho nội dung nặng nề.</p>
+          </div>
+          <div>
+            <strong>Liên quan</strong>
+            <a href="nutrition.html">Dinh dưỡng</a><br />
+            <a href="shop.html">Cửa hàng</a>
+          </div>
+          <div>
+            <strong>Giọng điệu</strong>
+            <p>Calm, practical, educational and accessible.</p>
+          </div>
+          <div>
+            <strong>Mở rộng sau</strong>
+            <p>Các bài viết có thể phát triển thành trang chi tiết với câu hỏi thường gặp, sản phẩm liên quan và phần tư vấn tiếp nối.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Veggevity</span>
+          <span>Editorial blog cards for trust and education</span>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

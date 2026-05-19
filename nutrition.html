@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dinh dưỡng | Veggevity</title>
+    <meta name="description" content="Tra cứu nhanh protein, B12, canxi và sắt trong một số nguyên liệu chay quen thuộc, cùng gợi ý thực đơn theo nhu cầu." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+
+      <nav class="site-nav">
+        <div class="nav-inner">
+          <a class="brand-mark" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="Logo Veggevity" />
+            <div class="brand-text">
+              <strong>Veggevity</strong>
+              <span>Ăn chay với sự rõ ràng, an tâm và chăm chút</span>
+            </div>
+          </a>
+          <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+            <a href="shop.html">Cửa hàng</a>
+            <a class="active" href="nutrition.html">Dinh dưỡng</a>
+            <a href="consultation.html">Tư vấn</a>
+            <a href="about.html">Về Veggevity</a>
+          </div>
+          <div class="nav-actions">
+            <button id="openCartBtn" class="nav-icon-btn">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+              <span id="cartBadge" class="cart-count">0</span>
+            </button>
+            <div class="user-dropdown">
+              <button class="nav-icon-btn user-btn">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+              </button>
+              <div class="dropdown-menu">
+                <a href="myorder.html">Đơn hàng của tôi</a>
+                <a href="profile.html">Thông tin cá nhân</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="nutrition-layout">
+          <div class="nutrition-panel reveal">
+            <strong class="display" style="font-size: 1.8rem">Tra cứu nguyên liệu</strong>
+            <p style="color: var(--muted)">Bạn có thể thử: tofu, mushroom, amaranth greens, fortified plant milk, lentils hoặc chia seeds.</p>
+            <form data-nutrition-form>
+              <div class="field">
+                <label for="nutrition-search">Tên nguyên liệu</label>
+                <input id="nutrition-search" type="text" placeholder="Nhập tên nguyên liệu..." />
+              </div>
+              <button class="button button-primary" type="submit">Xem tóm tắt</button>
+            </form>
+            <div class="tool-output hidden" data-nutrition-output>
+              <strong data-result-title>Kết quả</strong>
+              <div class="result-grid">
+                <div class="result-box" data-result-key="protein"><span>Protein</span><strong>--</strong></div>
+                <div class="result-box" data-result-key="b12"><span>B12</span><strong>--</strong></div>
+                <div class="result-box" data-result-key="calcium"><span>Canxi</span><strong>--</strong></div>
+                <div class="result-box" data-result-key="iron"><span>Sắt</span><strong>--</strong></div>
+              </div>
+              <p data-result-note></p>
+            </div>
+          </div>
+          <div class="visual-block reveal">
+            <img src="images/4. Cháo & Ngũ cốc ăn liền.png" alt="Món cháo và ngũ cốc phù hợp cho người cần bữa ăn nhẹ nhàng" />
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="section-copy reveal">
+            <div class="section-badge">Meal Suggestions</div>
+            <h2>Cùng một nền tảng, nhưng không cùng một lời khuyên cho tất cả mọi người.</h2>
+            <p>Veggevity chia gợi ý theo tình huống để người đọc thấy ngay đâu là hướng phù hợp với nhu cầu hiện tại của mình.</p>
+          </div>
+          <div class="tab-row">
+            <button class="tab active" type="button" data-suggestion-tab="elderly">Người cao tuổi</button>
+            <button class="tab" type="button" data-suggestion-tab="longterm">Ăn chay trường</button>
+            <button class="tab" type="button" data-suggestion-tab="bone">Hỗ trợ xương</button>
+            <button class="tab" type="button" data-suggestion-tab="sugar">Đường huyết</button>
+          </div>
+          <div class="suggestion-grid" data-suggestion-grid></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="section-copy reveal">
+            <div class="section-badge">Read More About Vegetarian Nutrition</div>
+            <h2>Đọc thêm những ghi chú ngắn về dinh dưỡng chay.</h2>
+          </div>
+          <div class="article-grid" data-blog-grid="nutrition"></div>
+          <div class="disclaimer" style="margin-top: 1rem">
+            Thông tin dinh dưỡng trên trang này dùng cho mục đích tham khảo và không thay thế tư vấn y khoa hoặc chẩn đoán chuyên môn.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="cta-band reveal">
+            <div>
+              <strong class="display">Cần lời khuyên cụ thể hơn cho bữa ăn của bạn?</strong>
+              <p>Hãy chuyển sang phần tư vấn để đặt câu hỏi, hoặc xem những món phù hợp hơn với nhu cầu hiện tại.</p>
+            </div>
+            <div class="contact-actions">
+              <a class="button button-primary" href="shop.html">Xem món phù hợp</a>
+              <a class="button button-secondary" href="consultation.html">Hỏi câu dinh dưỡng</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <div>
+            <strong>Khung tham khảo</strong>
+            <p>Veggevity diễn giải protein, B12, canxi và sắt theo hướng dễ hiểu để người dùng tự tin hơn khi lựa chọn.</p>
+          </div>
+          <div>
+            <strong>Tiếp theo</strong>
+            <a href="consultation.html">Tư vấn cá nhân</a><br />
+            <a href="blog.html">Đọc thêm kiến thức</a>
+          </div>
+          <div>
+            <strong>Phù hợp với</strong>
+            <p>Người ăn chay lâu năm, người lớn tuổi và gia đình muốn chọn bữa ăn nhẹ nhàng hơn.</p>
+          </div>
+          <div>
+            <strong>Lưu ý</strong>
+            <p>Nội dung được viết ngắn để dễ áp dụng trong quyết định hàng ngày, không thay thế lời khuyên y khoa cá nhân.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Veggevity</span>
+          <span>Nutrition lookup and guided meal suggestions</span>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
